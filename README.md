@@ -3,7 +3,7 @@
 Sistema desktop em C# (Windows Forms) para controle de estoque.
 
 ## Funcionalidades
-- [x] Cadastro de produtos
+- [ ] Cadastro de produtos
 - [ ] Entrada de estoque
 - [ ] Saída / venda
 - [ ] Relatórios
