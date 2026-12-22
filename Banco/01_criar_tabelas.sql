@@ -9,4 +9,4 @@ BEGIN
         EstoqueMinimo INT            NOT NULL DEFAULT 0,
         SaldoAtual    INT            NOT NULL DEFAULT 0
     );
-END
+END-

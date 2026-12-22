@@ -1,0 +1,276 @@
+﻿namespace ControleDeEstoque
+{
+    partial class frmProduto
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            lblCodigo = new Label();
+            txtbCodigo = new TextBox();
+            lblCategoria = new Label();
+            lblUnidade = new Label();
+            cbCategoria = new ComboBox();
+            cbUnidade = new ComboBox();
+            lblDescricao = new Label();
+            txtbDescricao = new TextBox();
+            lblFornecedor = new Label();
+            comboBox1 = new ComboBox();
+            llblPreco = new Label();
+            txtbPreco = new TextBox();
+            label1 = new Label();
+            label2 = new Label();
+            numEstoqueMinimo = new NumericUpDown();
+            numEstoqueInicial = new NumericUpDown();
+            label3 = new Label();
+            txtObservacoes = new TextBox();
+            btnSalvar = new Button();
+            bntCancelar = new Button();
+            ((System.ComponentModel.ISupportInitialize)numEstoqueMinimo).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numEstoqueInicial).BeginInit();
+            SuspendLayout();
+            // 
+            // lblCodigo
+            // 
+            lblCodigo.AutoSize = true;
+            lblCodigo.Location = new Point(33, 35);
+            lblCodigo.Name = "lblCodigo";
+            lblCodigo.Size = new Size(52, 15);
+            lblCodigo.TabIndex = 0;
+            lblCodigo.Text = "Código: ";
+            // 
+            // txtbCodigo
+            // 
+            txtbCodigo.Location = new Point(33, 53);
+            txtbCodigo.Name = "txtbCodigo";
+            txtbCodigo.Size = new Size(165, 23);
+            txtbCodigo.TabIndex = 1;
+            // 
+            // lblCategoria
+            // 
+            lblCategoria.AutoSize = true;
+            lblCategoria.Location = new Point(224, 35);
+            lblCategoria.Name = "lblCategoria";
+            lblCategoria.Size = new Size(61, 15);
+            lblCategoria.TabIndex = 2;
+            lblCategoria.Text = "Categoria:";
+            // 
+            // lblUnidade
+            // 
+            lblUnidade.AutoSize = true;
+            lblUnidade.Location = new Point(414, 35);
+            lblUnidade.Name = "lblUnidade";
+            lblUnidade.Size = new Size(57, 15);
+            lblUnidade.TabIndex = 4;
+            lblUnidade.Text = "Unidade: ";
+            // 
+            // cbCategoria
+            // 
+            cbCategoria.FormattingEnabled = true;
+            cbCategoria.Location = new Point(224, 53);
+            cbCategoria.Name = "cbCategoria";
+            cbCategoria.Size = new Size(165, 23);
+            cbCategoria.TabIndex = 5;
+            // 
+            // cbUnidade
+            // 
+            cbUnidade.FormattingEnabled = true;
+            cbUnidade.Location = new Point(414, 53);
+            cbUnidade.Name = "cbUnidade";
+            cbUnidade.Size = new Size(143, 23);
+            cbUnidade.TabIndex = 6;
+            // 
+            // lblDescricao
+            // 
+            lblDescricao.AutoSize = true;
+            lblDescricao.Location = new Point(33, 91);
+            lblDescricao.Name = "lblDescricao";
+            lblDescricao.Size = new Size(127, 15);
+            lblDescricao.TabIndex = 7;
+            lblDescricao.Text = "Descrição do Produto: ";
+            // 
+            // txtbDescricao
+            // 
+            txtbDescricao.Location = new Point(33, 109);
+            txtbDescricao.Name = "txtbDescricao";
+            txtbDescricao.Size = new Size(524, 23);
+            txtbDescricao.TabIndex = 8;
+            // 
+            // lblFornecedor
+            // 
+            lblFornecedor.AutoSize = true;
+            lblFornecedor.Location = new Point(33, 161);
+            lblFornecedor.Name = "lblFornecedor";
+            lblFornecedor.Size = new Size(70, 15);
+            lblFornecedor.TabIndex = 9;
+            lblFornecedor.Text = "Fornecedor:";
+            // 
+            // comboBox1
+            // 
+            comboBox1.FormattingEnabled = true;
+            comboBox1.Location = new Point(33, 179);
+            comboBox1.Name = "comboBox1";
+            comboBox1.Size = new Size(287, 23);
+            comboBox1.TabIndex = 10;
+            // 
+            // llblPreco
+            // 
+            llblPreco.AutoSize = true;
+            llblPreco.Location = new Point(347, 161);
+            llblPreco.Name = "llblPreco";
+            llblPreco.Size = new Size(112, 15);
+            llblPreco.TabIndex = 11;
+            llblPreco.Text = "Preço Unitário (R$) :";
+            // 
+            // txtbPreco
+            // 
+            txtbPreco.Location = new Point(347, 179);
+            txtbPreco.Name = "txtbPreco";
+            txtbPreco.Size = new Size(210, 23);
+            txtbPreco.TabIndex = 12;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(33, 235);
+            label1.Name = "label1";
+            label1.Size = new Size(100, 15);
+            label1.TabIndex = 13;
+            label1.Text = "Estoque Mínimo: ";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(347, 235);
+            label2.Name = "label2";
+            label2.Size = new Size(89, 15);
+            label2.TabIndex = 14;
+            label2.Text = "Estoque Inicial: ";
+            // 
+            // numEstoqueMinimo
+            // 
+            numEstoqueMinimo.Location = new Point(33, 253);
+            numEstoqueMinimo.Name = "numEstoqueMinimo";
+            numEstoqueMinimo.Size = new Size(120, 23);
+            numEstoqueMinimo.TabIndex = 15;
+            // 
+            // numEstoqueInicial
+            // 
+            numEstoqueInicial.Location = new Point(347, 253);
+            numEstoqueInicial.Name = "numEstoqueInicial";
+            numEstoqueInicial.Size = new Size(120, 23);
+            numEstoqueInicial.TabIndex = 16;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(33, 319);
+            label3.Name = "label3";
+            label3.Size = new Size(77, 15);
+            label3.TabIndex = 17;
+            label3.Text = "Observações:";
+            // 
+            // txtObservacoes
+            // 
+            txtObservacoes.Location = new Point(33, 337);
+            txtObservacoes.Name = "txtObservacoes";
+            txtObservacoes.Size = new Size(485, 23);
+            txtObservacoes.TabIndex = 18;
+            // 
+            // btnSalvar
+            // 
+            btnSalvar.Location = new Point(330, 406);
+            btnSalvar.Name = "btnSalvar";
+            btnSalvar.Size = new Size(92, 25);
+            btnSalvar.TabIndex = 19;
+            btnSalvar.Text = "Salvar";
+            btnSalvar.UseVisualStyleBackColor = true;
+            // 
+            // bntCancelar
+            // 
+            bntCancelar.Location = new Point(465, 406);
+            bntCancelar.Name = "bntCancelar";
+            bntCancelar.Size = new Size(92, 25);
+            bntCancelar.TabIndex = 20;
+            bntCancelar.Text = "Cancelar";
+            bntCancelar.UseVisualStyleBackColor = true;
+            // 
+            // frmProduto
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(569, 456);
+            Controls.Add(bntCancelar);
+            Controls.Add(btnSalvar);
+            Controls.Add(txtObservacoes);
+            Controls.Add(label3);
+            Controls.Add(numEstoqueInicial);
+            Controls.Add(numEstoqueMinimo);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Controls.Add(txtbPreco);
+            Controls.Add(llblPreco);
+            Controls.Add(comboBox1);
+            Controls.Add(lblFornecedor);
+            Controls.Add(txtbDescricao);
+            Controls.Add(lblDescricao);
+            Controls.Add(cbUnidade);
+            Controls.Add(cbCategoria);
+            Controls.Add(lblUnidade);
+            Controls.Add(lblCategoria);
+            Controls.Add(txtbCodigo);
+            Controls.Add(lblCodigo);
+            Name = "frmProduto";
+            Text = "Novo Produto";
+            ((System.ComponentModel.ISupportInitialize)numEstoqueMinimo).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numEstoqueInicial).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label lblCodigo;
+        private TextBox txtbCodigo;
+        private Label lblCategoria;
+        private Label lblUnidade;
+        private ComboBox cbCategoria;
+        private ComboBox cbUnidade;
+        private Label lblDescricao;
+        private TextBox txtbDescricao;
+        private Label lblFornecedor;
+        private ComboBox comboBox1;
+        private Label llblPreco;
+        private TextBox txtbPreco;
+        private Label label1;
+        private Label label2;
+        private NumericUpDown numEstoqueMinimo;
+        private NumericUpDown numEstoqueInicial;
+        private Label label3;
+        private TextBox txtObservacoes;
+        private Button btnSalvar;
+        private Button bntCancelar;
+    }
+}
