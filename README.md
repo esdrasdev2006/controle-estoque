@@ -9,11 +9,12 @@ Sistema desktop em C# (Windows Forms) para controle de estoque.
 - [ ] Relatórios
 
 ## Tecnologias
-- C# / .NET
+- C# / .NET 8
 - Windows Forms
-- SQL Server (ou SQLite)
+- SQL Server LocalDB (ADO.NET com Microsoft.Data.SqlClient)
 
 ## Como rodar
 1. Clone o repositório
-2. Abra a solution no Visual Studio
-3. (instruções do banco)
+2. Crie um banco chamado `ControleEstoque` no SQL Server LocalDB
+3. Execute, nesta ordem, `Banco/01_criar_tabelas.sql` e `Banco/02_dados_exemplo.sql`
+4. Abra a solution no Visual Studio e aperte F5
