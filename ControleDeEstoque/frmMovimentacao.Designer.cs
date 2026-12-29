@@ -33,20 +33,20 @@
             radEntrada = new RadioButton();
             label1 = new Label();
             cbProduto = new ComboBox();
-            cbFornecedor = new ComboBox();
-            label2 = new Label();
+            cboParceiro = new ComboBox();
+            lblParceiro = new Label();
             label3 = new Label();
-            numericUpDown1 = new NumericUpDown();
+            numQuantidade = new NumericUpDown();
             label4 = new Label();
             dtpData = new DateTimePicker();
             label5 = new Label();
-            txtbNota = new TextBox();
+            txtNota = new TextBox();
             txtObservacoes = new TextBox();
             label6 = new Label();
-            bntConfirmar = new Button();
+            btnConfirmar = new Button();
             btnCancelar = new Button();
             grpTipo.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numQuantidade).BeginInit();
             SuspendLayout();
             // 
             // grpTipo
@@ -99,22 +99,22 @@
             cbProduto.Size = new Size(516, 23);
             cbProduto.TabIndex = 2;
             // 
-            // cbFornecedor
+            // cboParceiro
             // 
-            cbFornecedor.FormattingEnabled = true;
-            cbFornecedor.Location = new Point(12, 235);
-            cbFornecedor.Name = "cbFornecedor";
-            cbFornecedor.Size = new Size(443, 23);
-            cbFornecedor.TabIndex = 4;
+            cboParceiro.FormattingEnabled = true;
+            cboParceiro.Location = new Point(12, 235);
+            cboParceiro.Name = "cboParceiro";
+            cboParceiro.Size = new Size(443, 23);
+            cboParceiro.TabIndex = 4;
             // 
-            // label2
+            // lblParceiro
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(12, 217);
-            label2.Name = "label2";
-            label2.Size = new Size(70, 15);
-            label2.TabIndex = 3;
-            label2.Text = "Fornecedor:";
+            lblParceiro.AutoSize = true;
+            lblParceiro.Location = new Point(12, 217);
+            lblParceiro.Name = "lblParceiro";
+            lblParceiro.Size = new Size(70, 15);
+            lblParceiro.TabIndex = 3;
+            lblParceiro.Text = "Fornecedor:";
             // 
             // label3
             // 
@@ -125,15 +125,15 @@
             label3.TabIndex = 5;
             label3.Text = "Quantidade:";
             // 
-            // numericUpDown1
+            // numQuantidade
             // 
-            numericUpDown1.Location = new Point(12, 170);
-            numericUpDown1.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
-            numericUpDown1.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
-            numericUpDown1.Name = "numericUpDown1";
-            numericUpDown1.Size = new Size(152, 23);
-            numericUpDown1.TabIndex = 6;
-            numericUpDown1.Value = new decimal(new int[] { 1, 0, 0, 0 });
+            numQuantidade.Location = new Point(12, 170);
+            numQuantidade.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            numQuantidade.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            numQuantidade.Name = "numQuantidade";
+            numQuantidade.Size = new Size(152, 23);
+            numQuantidade.TabIndex = 6;
+            numQuantidade.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
             // label4
             // 
@@ -161,12 +161,12 @@
             label5.TabIndex = 9;
             label5.Text = "Nº Nota Fiscal:";
             // 
-            // txtbNota
+            // txtNota
             // 
-            txtbNota.Location = new Point(377, 169);
-            txtbNota.Name = "txtbNota";
-            txtbNota.Size = new Size(151, 23);
-            txtbNota.TabIndex = 10;
+            txtNota.Location = new Point(377, 169);
+            txtNota.Name = "txtNota";
+            txtNota.Size = new Size(151, 23);
+            txtNota.TabIndex = 10;
             // 
             // txtObservacoes
             // 
@@ -184,14 +184,14 @@
             label6.TabIndex = 19;
             label6.Text = "Observações:";
             // 
-            // bntConfirmar
+            // btnConfirmar
             // 
-            bntConfirmar.Location = new Point(252, 409);
-            bntConfirmar.Name = "bntConfirmar";
-            bntConfirmar.Size = new Size(118, 23);
-            bntConfirmar.TabIndex = 21;
-            bntConfirmar.Text = "Confirmar";
-            bntConfirmar.UseVisualStyleBackColor = true;
+            btnConfirmar.Location = new Point(252, 409);
+            btnConfirmar.Name = "btnConfirmar";
+            btnConfirmar.Size = new Size(118, 23);
+            btnConfirmar.TabIndex = 21;
+            btnConfirmar.Text = "Confirmar";
+            btnConfirmar.UseVisualStyleBackColor = true;
             // 
             // btnCancelar
             // 
@@ -204,21 +204,23 @@
             // 
             // frmMovimentacao
             // 
+            AcceptButton = btnConfirmar;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            CancelButton = btnCancelar;
             ClientSize = new Size(540, 454);
             Controls.Add(btnCancelar);
-            Controls.Add(bntConfirmar);
+            Controls.Add(btnConfirmar);
             Controls.Add(txtObservacoes);
             Controls.Add(label6);
-            Controls.Add(txtbNota);
+            Controls.Add(txtNota);
             Controls.Add(label5);
             Controls.Add(dtpData);
             Controls.Add(label4);
-            Controls.Add(numericUpDown1);
+            Controls.Add(numQuantidade);
             Controls.Add(label3);
-            Controls.Add(cbFornecedor);
-            Controls.Add(label2);
+            Controls.Add(cboParceiro);
+            Controls.Add(lblParceiro);
             Controls.Add(cbProduto);
             Controls.Add(label1);
             Controls.Add(grpTipo);
@@ -228,10 +230,10 @@
             Name = "frmMovimentacao";
             ShowInTaskbar = false;
             StartPosition = FormStartPosition.CenterParent;
-            Text = "frmMovimentacao";
+            Text = "Registrar Movimentação";
             grpTipo.ResumeLayout(false);
             grpTipo.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numQuantidade).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -243,17 +245,17 @@
         private RadioButton radEntrada;
         private Label label1;
         private ComboBox cbProduto;
-        private ComboBox cbFornecedor;
-        private Label label2;
+        private ComboBox cboParceiro;
+        private Label lblParceiro;
         private Label label3;
-        private NumericUpDown numericUpDown1;
+        private NumericUpDown numQuantidade;
         private Label label4;
         private DateTimePicker dtpData;
         private Label label5;
-        private TextBox txtbNota;
+        private TextBox txtNota;
         private TextBox txtObservacoes;
         private Label label6;
-        private Button bntConfirmar;
+        private Button btnConfirmar;
         private Button btnCancelar;
     }
 }

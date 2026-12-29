@@ -36,8 +36,8 @@
             cbUnidade = new ComboBox();
             lblDescricao = new Label();
             txtbDescricao = new TextBox();
-            lblParceiro = new Label();
-            cboParceiro = new ComboBox();
+            lblFornecedor = new Label();
+            cboFornecedor = new ComboBox();
             llblPreco = new Label();
             txtbPreco = new TextBox();
             label1 = new Label();
@@ -47,7 +47,7 @@
             label3 = new Label();
             txtObservacoes = new TextBox();
             btnSalvar = new Button();
-            bntCancelar = new Button();
+            btnCancelar = new Button();
             ((System.ComponentModel.ISupportInitialize)numEstoqueMinimo).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numEstoqueInicial).BeginInit();
             SuspendLayout();
@@ -119,22 +119,22 @@
             txtbDescricao.Size = new Size(524, 23);
             txtbDescricao.TabIndex = 8;
             // 
-            // lblParceiro
+            // lblFornecedor
             // 
-            lblParceiro.AutoSize = true;
-            lblParceiro.Location = new Point(33, 161);
-            lblParceiro.Name = "lblParceiro";
-            lblParceiro.Size = new Size(70, 15);
-            lblParceiro.TabIndex = 9;
-            lblParceiro.Text = "Fornecedor:";
+            lblFornecedor.AutoSize = true;
+            lblFornecedor.Location = new Point(33, 161);
+            lblFornecedor.Name = "lblFornecedor";
+            lblFornecedor.Size = new Size(70, 15);
+            lblFornecedor.TabIndex = 9;
+            lblFornecedor.Text = "Fornecedor:";
             // 
-            // cboParceiro
+            // cboFornecedor
             // 
-            cboParceiro.FormattingEnabled = true;
-            cboParceiro.Location = new Point(33, 179);
-            cboParceiro.Name = "cboParceiro";
-            cboParceiro.Size = new Size(287, 23);
-            cboParceiro.TabIndex = 10;
+            cboFornecedor.FormattingEnabled = true;
+            cboFornecedor.Location = new Point(33, 179);
+            cboFornecedor.Name = "cboFornecedor";
+            cboFornecedor.Size = new Size(287, 23);
+            cboFornecedor.TabIndex = 10;
             // 
             // llblPreco
             // 
@@ -213,23 +213,23 @@
             btnSalvar.Text = "Salvar";
             btnSalvar.UseVisualStyleBackColor = true;
             // 
-            // bntCancelar
+            // btnCancelar
             // 
-            bntCancelar.Location = new Point(465, 406);
-            bntCancelar.Name = "bntCancelar";
-            bntCancelar.Size = new Size(92, 25);
-            bntCancelar.TabIndex = 20;
-            bntCancelar.Text = "Cancelar";
-            bntCancelar.UseVisualStyleBackColor = true;
+            btnCancelar.Location = new Point(465, 406);
+            btnCancelar.Name = "btnCancelar";
+            btnCancelar.Size = new Size(92, 25);
+            btnCancelar.TabIndex = 20;
+            btnCancelar.Text = "Cancelar";
+            btnCancelar.UseVisualStyleBackColor = true;
             // 
             // frmProduto
             // 
             AcceptButton = btnSalvar;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            CancelButton = bntCancelar;
+            CancelButton = btnCancelar;
             ClientSize = new Size(569, 456);
-            Controls.Add(bntCancelar);
+            Controls.Add(btnCancelar);
             Controls.Add(btnSalvar);
             Controls.Add(txtObservacoes);
             Controls.Add(label3);
@@ -239,8 +239,8 @@
             Controls.Add(label1);
             Controls.Add(txtbPreco);
             Controls.Add(llblPreco);
-            Controls.Add(cboParceiro);
-            Controls.Add(lblParceiro);
+            Controls.Add(cboFornecedor);
+            Controls.Add(lblFornecedor);
             Controls.Add(txtbDescricao);
             Controls.Add(lblDescricao);
             Controls.Add(cbUnidade);
@@ -272,8 +272,8 @@
         private ComboBox cbUnidade;
         private Label lblDescricao;
         private TextBox txtbDescricao;
-        private Label lblParceiro;
-        private ComboBox cboParceiro;
+        private Label lblFornecedor;
+        private ComboBox cboFornecedor;
         private Label llblPreco;
         private TextBox txtbPreco;
         private Label label1;
@@ -283,6 +283,6 @@
         private Label label3;
         private TextBox txtObservacoes;
         private Button btnSalvar;
-        private Button bntCancelar;
+        private Button btnCancelar;
     }
 }

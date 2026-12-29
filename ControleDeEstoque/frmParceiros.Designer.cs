@@ -33,7 +33,7 @@
             colNome = new DataGridViewTextBoxColumn();
             colDocumento = new DataGridViewTextBoxColumn();
             colTelefone = new DataGridViewTextBoxColumn();
-            groupBox1 = new GroupBox();
+            grpDados = new GroupBox();
             txtTelefone = new TextBox();
             lblTelefone = new Label();
             txtDocumento = new TextBox();
@@ -45,7 +45,7 @@
             btnInativar = new Button();
             btnFechar = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvParceiros).BeginInit();
-            groupBox1.SuspendLayout();
+            grpDados.SuspendLayout();
             SuspendLayout();
             // 
             // dgvParceiros
@@ -91,20 +91,20 @@
             colTelefone.Name = "colTelefone";
             colTelefone.ReadOnly = true;
             // 
-            // groupBox1
+            // grpDados
             // 
-            groupBox1.Controls.Add(txtTelefone);
-            groupBox1.Controls.Add(lblTelefone);
-            groupBox1.Controls.Add(txtDocumento);
-            groupBox1.Controls.Add(lblDocumento);
-            groupBox1.Controls.Add(txtNome);
-            groupBox1.Controls.Add(lblNome);
-            groupBox1.Location = new Point(360, 12);
-            groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(292, 104);
-            groupBox1.TabIndex = 1;
-            groupBox1.TabStop = false;
-            groupBox1.Text = "Dados";
+            grpDados.Controls.Add(txtTelefone);
+            grpDados.Controls.Add(lblTelefone);
+            grpDados.Controls.Add(txtDocumento);
+            grpDados.Controls.Add(lblDocumento);
+            grpDados.Controls.Add(txtNome);
+            grpDados.Controls.Add(lblNome);
+            grpDados.Location = new Point(360, 12);
+            grpDados.Name = "grpDados";
+            grpDados.Size = new Size(292, 104);
+            grpDados.TabIndex = 1;
+            grpDados.TabStop = false;
+            grpDados.Text = "Dados";
             // 
             // txtTelefone
             // 
@@ -195,14 +195,16 @@
             // 
             // frmParceiros
             // 
+            AcceptButton = btnSalvar;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            CancelButton = btnFechar;
             ClientSize = new Size(664, 461);
             Controls.Add(btnFechar);
             Controls.Add(btnInativar);
             Controls.Add(btnSalvar);
             Controls.Add(btnNovo);
-            Controls.Add(groupBox1);
+            Controls.Add(grpDados);
             Controls.Add(dgvParceiros);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
@@ -212,8 +214,8 @@
             StartPosition = FormStartPosition.CenterParent;
             Text = "Cadastro";
             ((System.ComponentModel.ISupportInitialize)dgvParceiros).EndInit();
-            groupBox1.ResumeLayout(false);
-            groupBox1.PerformLayout();
+            grpDados.ResumeLayout(false);
+            grpDados.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -224,7 +226,7 @@
         private DataGridViewTextBoxColumn colNome;
         private DataGridViewTextBoxColumn colDocumento;
         private DataGridViewTextBoxColumn colTelefone;
-        private GroupBox groupBox1;
+        private GroupBox grpDados;
         private TextBox txtNome;
         private Label lblNome;
         private TextBox txtDocumento;
