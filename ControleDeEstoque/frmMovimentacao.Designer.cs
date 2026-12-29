@@ -32,7 +32,7 @@
             radSaida = new RadioButton();
             radEntrada = new RadioButton();
             label1 = new Label();
-            cbProduto = new ComboBox();
+            cboProduto = new ComboBox();
             cboParceiro = new ComboBox();
             lblParceiro = new Label();
             label3 = new Label();
@@ -91,13 +91,13 @@
             label1.TabIndex = 1;
             label1.Text = "Produto: ";
             // 
-            // cbProduto
+            // cboProduto
             // 
-            cbProduto.FormattingEnabled = true;
-            cbProduto.Location = new Point(12, 103);
-            cbProduto.Name = "cbProduto";
-            cbProduto.Size = new Size(516, 23);
-            cbProduto.TabIndex = 2;
+            cboProduto.FormattingEnabled = true;
+            cboProduto.Location = new Point(12, 103);
+            cboProduto.Name = "cboProduto";
+            cboProduto.Size = new Size(516, 23);
+            cboProduto.TabIndex = 2;
             // 
             // cboParceiro
             // 
@@ -221,7 +221,7 @@
             Controls.Add(label3);
             Controls.Add(cboParceiro);
             Controls.Add(lblParceiro);
-            Controls.Add(cbProduto);
+            Controls.Add(cboProduto);
             Controls.Add(label1);
             Controls.Add(grpTipo);
             FormBorderStyle = FormBorderStyle.FixedDialog;
@@ -244,7 +244,7 @@
         private RadioButton radSaida;
         private RadioButton radEntrada;
         private Label label1;
-        private ComboBox cbProduto;
+        private ComboBox cboProduto;
         private ComboBox cboParceiro;
         private Label lblParceiro;
         private Label label3;
