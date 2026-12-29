@@ -29,9 +29,10 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmPrincipal));
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
             statusStrip1 = new StatusStrip();
             lblStatus = new ToolStripStatusLabel();
             lblResumo = new ToolStripStatusLabel();
@@ -115,14 +116,13 @@
             // lblUsuario
             // 
             lblUsuario.Name = "lblUsuario";
-            lblUsuario.Size = new Size(135, 17);
-            lblUsuario.Text = "Usuário = administrador";
+            lblUsuario.Size = new Size(127, 17);
+            lblUsuario.Text = "Usuário: administrador";
             // 
             // lblData
             // 
             lblData.Name = "lblData";
-            lblData.Size = new Size(65, 17);
-            lblData.Text = "27/12/2026";
+            lblData.Size = new Size(0, 17);
             // 
             // menuStrip1
             // 
@@ -338,31 +338,30 @@
             // 
             dgvProdutos.AllowUserToAddRows = false;
             dgvProdutos.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.BackColor = Color.WhiteSmoke;
-            dgvProdutos.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle9.BackColor = Color.WhiteSmoke;
+            dgvProdutos.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle9;
             dgvProdutos.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgvProdutos.BackgroundColor = Color.White;
             dgvProdutos.BorderStyle = BorderStyle.Fixed3D;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = SystemColors.ButtonFace;
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle2.ForeColor = SystemColors.WindowText;
-            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvProdutos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle10.BackColor = SystemColors.ButtonFace;
+            dataGridViewCellStyle10.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle10.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle10.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle10.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle10.WrapMode = DataGridViewTriState.True;
+            dgvProdutos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
             dgvProdutos.ColumnHeadersHeight = 30;
             dgvProdutos.Columns.AddRange(new DataGridViewColumn[] { colCodigo, colProduto, colCategoria, colUnidade, colSaldo, colMinimo, colPreco, colSituacao });
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle3.BackColor = SystemColors.Window;
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle3.ForeColor = SystemColors.ControlText;
-            dataGridViewCellStyle3.Format = "N2";
-            dataGridViewCellStyle3.NullValue = null;
-            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
-            dgvProdutos.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle12.BackColor = SystemColors.Window;
+            dataGridViewCellStyle12.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle12.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle12.NullValue = null;
+            dataGridViewCellStyle12.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle12.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle12.WrapMode = DataGridViewTriState.False;
+            dgvProdutos.DefaultCellStyle = dataGridViewCellStyle12;
             dgvProdutos.EnableHeadersVisualStyles = false;
             dgvProdutos.Location = new Point(8, 119);
             dgvProdutos.MultiSelect = false;
@@ -417,6 +416,8 @@
             // colPreco
             // 
             colPreco.DataPropertyName = "Preco";
+            dataGridViewCellStyle11.Format = "N2";
+            colPreco.DefaultCellStyle = dataGridViewCellStyle11;
             colPreco.HeaderText = "Preço Unid. (R$)";
             colPreco.Name = "colPreco";
             colPreco.Width = 110;
@@ -436,6 +437,7 @@
             btnNovoproduto.TabIndex = 5;
             btnNovoproduto.Text = "Novo Produto";
             btnNovoproduto.UseVisualStyleBackColor = true;
+            btnNovoproduto.Click += btnNovoproduto_Click;
             // 
             // btnEditarproduto
             // 
@@ -472,6 +474,7 @@
             btnRegistrarEntrada.TabIndex = 9;
             btnRegistrarEntrada.Text = "Entrada";
             btnRegistrarEntrada.UseVisualStyleBackColor = true;
+            btnRegistrarEntrada.Click += btnRegistrarEntrada_Click;
             // 
             // frmPrincipal
             // 
@@ -492,7 +495,7 @@
             MainMenuStrip = menuStrip1;
             Name = "frmPrincipal";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Controle Estoque - Distribuidora de Cimento";
+            Text = "Controle Estoque - Distribuidora de Cimentos";
             Load += frmPrincipal_Load;
             statusStrip1.ResumeLayout(false);
             statusStrip1.PerformLayout();
@@ -541,6 +544,11 @@
         private Button btnPesquisar;
         private Button btnLimpar;
         private DataGridView dgvProdutos;
+        private Button btnNovoproduto;
+        private Button btnEditarproduto;
+        private Button btnExcluirproduto;
+        private Button btnRegistrarSaida;
+        private Button btnRegistrarEntrada;
         private DataGridViewTextBoxColumn colCodigo;
         private DataGridViewTextBoxColumn colProduto;
         private DataGridViewTextBoxColumn colCategoria;
@@ -549,10 +557,5 @@
         private DataGridViewTextBoxColumn colMinimo;
         private DataGridViewTextBoxColumn colPreco;
         private DataGridViewTextBoxColumn colSituacao;
-        private Button btnNovoproduto;
-        private Button btnEditarproduto;
-        private Button btnExcluirproduto;
-        private Button btnRegistrarSaida;
-        private Button btnRegistrarEntrada;
     }
 }

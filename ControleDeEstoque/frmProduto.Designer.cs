@@ -36,8 +36,8 @@
             cbUnidade = new ComboBox();
             lblDescricao = new Label();
             txtbDescricao = new TextBox();
-            lblFornecedor = new Label();
-            comboBox1 = new ComboBox();
+            lblParceiro = new Label();
+            cboParceiro = new ComboBox();
             llblPreco = new Label();
             txtbPreco = new TextBox();
             label1 = new Label();
@@ -114,26 +114,27 @@
             // txtbDescricao
             // 
             txtbDescricao.Location = new Point(33, 109);
+            txtbDescricao.Multiline = true;
             txtbDescricao.Name = "txtbDescricao";
             txtbDescricao.Size = new Size(524, 23);
             txtbDescricao.TabIndex = 8;
             // 
-            // lblFornecedor
+            // lblParceiro
             // 
-            lblFornecedor.AutoSize = true;
-            lblFornecedor.Location = new Point(33, 161);
-            lblFornecedor.Name = "lblFornecedor";
-            lblFornecedor.Size = new Size(70, 15);
-            lblFornecedor.TabIndex = 9;
-            lblFornecedor.Text = "Fornecedor:";
+            lblParceiro.AutoSize = true;
+            lblParceiro.Location = new Point(33, 161);
+            lblParceiro.Name = "lblParceiro";
+            lblParceiro.Size = new Size(70, 15);
+            lblParceiro.TabIndex = 9;
+            lblParceiro.Text = "Fornecedor:";
             // 
-            // comboBox1
+            // cboParceiro
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(33, 179);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(287, 23);
-            comboBox1.TabIndex = 10;
+            cboParceiro.FormattingEnabled = true;
+            cboParceiro.Location = new Point(33, 179);
+            cboParceiro.Name = "cboParceiro";
+            cboParceiro.Size = new Size(287, 23);
+            cboParceiro.TabIndex = 10;
             // 
             // llblPreco
             // 
@@ -147,6 +148,7 @@
             // txtbPreco
             // 
             txtbPreco.Location = new Point(347, 179);
+            txtbPreco.Multiline = true;
             txtbPreco.Name = "txtbPreco";
             txtbPreco.Size = new Size(210, 23);
             txtbPreco.TabIndex = 12;
@@ -172,6 +174,7 @@
             // numEstoqueMinimo
             // 
             numEstoqueMinimo.Location = new Point(33, 253);
+            numEstoqueMinimo.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             numEstoqueMinimo.Name = "numEstoqueMinimo";
             numEstoqueMinimo.Size = new Size(120, 23);
             numEstoqueMinimo.TabIndex = 15;
@@ -179,6 +182,7 @@
             // numEstoqueInicial
             // 
             numEstoqueInicial.Location = new Point(347, 253);
+            numEstoqueInicial.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             numEstoqueInicial.Name = "numEstoqueInicial";
             numEstoqueInicial.Size = new Size(120, 23);
             numEstoqueInicial.TabIndex = 16;
@@ -195,6 +199,7 @@
             // txtObservacoes
             // 
             txtObservacoes.Location = new Point(33, 337);
+            txtObservacoes.Multiline = true;
             txtObservacoes.Name = "txtObservacoes";
             txtObservacoes.Size = new Size(485, 23);
             txtObservacoes.TabIndex = 18;
@@ -219,8 +224,10 @@
             // 
             // frmProduto
             // 
+            AcceptButton = btnSalvar;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            CancelButton = bntCancelar;
             ClientSize = new Size(569, 456);
             Controls.Add(bntCancelar);
             Controls.Add(btnSalvar);
@@ -232,8 +239,8 @@
             Controls.Add(label1);
             Controls.Add(txtbPreco);
             Controls.Add(llblPreco);
-            Controls.Add(comboBox1);
-            Controls.Add(lblFornecedor);
+            Controls.Add(cboParceiro);
+            Controls.Add(lblParceiro);
             Controls.Add(txtbDescricao);
             Controls.Add(lblDescricao);
             Controls.Add(cbUnidade);
@@ -242,7 +249,12 @@
             Controls.Add(lblCategoria);
             Controls.Add(txtbCodigo);
             Controls.Add(lblCodigo);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "frmProduto";
+            ShowInTaskbar = false;
+            StartPosition = FormStartPosition.CenterParent;
             Text = "Novo Produto";
             ((System.ComponentModel.ISupportInitialize)numEstoqueMinimo).EndInit();
             ((System.ComponentModel.ISupportInitialize)numEstoqueInicial).EndInit();
@@ -260,8 +272,8 @@
         private ComboBox cbUnidade;
         private Label lblDescricao;
         private TextBox txtbDescricao;
-        private Label lblFornecedor;
-        private ComboBox comboBox1;
+        private Label lblParceiro;
+        private ComboBox cboParceiro;
         private Label llblPreco;
         private TextBox txtbPreco;
         private Label label1;

@@ -67,13 +67,13 @@
             radSaida.Name = "radSaida";
             radSaida.Size = new Size(161, 19);
             radSaida.TabIndex = 1;
-            radSaida.TabStop = true;
-            radSaida.Text = "Saida (Venda / Expedição)";
+            radSaida.Text = "Saída (Venda / Expedição)";
             radSaida.UseVisualStyleBackColor = true;
             // 
             // radEntrada
             // 
             radEntrada.AutoSize = true;
+            radEntrada.Checked = true;
             radEntrada.Location = new Point(6, 30);
             radEntrada.Name = "radEntrada";
             radEntrada.Size = new Size(146, 19);
@@ -128,9 +128,12 @@
             // numericUpDown1
             // 
             numericUpDown1.Location = new Point(12, 170);
+            numericUpDown1.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            numericUpDown1.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numericUpDown1.Name = "numericUpDown1";
             numericUpDown1.Size = new Size(152, 23);
             numericUpDown1.TabIndex = 6;
+            numericUpDown1.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
             // label4
             // 
@@ -187,7 +190,7 @@
             bntConfirmar.Name = "bntConfirmar";
             bntConfirmar.Size = new Size(118, 23);
             bntConfirmar.TabIndex = 21;
-            bntConfirmar.Text = "CONFIRMAR";
+            bntConfirmar.Text = "Confirmar";
             bntConfirmar.UseVisualStyleBackColor = true;
             // 
             // btnCancelar
@@ -196,7 +199,7 @@
             btnCancelar.Name = "btnCancelar";
             btnCancelar.Size = new Size(118, 23);
             btnCancelar.TabIndex = 22;
-            btnCancelar.Text = "CANCELAR";
+            btnCancelar.Text = "Cancelar";
             btnCancelar.UseVisualStyleBackColor = true;
             // 
             // frmMovimentacao
@@ -219,7 +222,12 @@
             Controls.Add(cbProduto);
             Controls.Add(label1);
             Controls.Add(grpTipo);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "frmMovimentacao";
+            ShowInTaskbar = false;
+            StartPosition = FormStartPosition.CenterParent;
             Text = "frmMovimentacao";
             grpTipo.ResumeLayout(false);
             grpTipo.PerformLayout();

@@ -92,5 +92,17 @@ namespace ControleDeEstoque
                     break;
             }
         }
+
+        private void btnNovoproduto_Click(object sender, EventArgs e)
+        {
+            frmProduto Tela = new frmProduto();
+            Tela.Show();
+        }
+
+        private void btnRegistrarEntrada_Click(object sender, EventArgs e)
+        {
+            frmMovimentacao Tela = new frmMovimentacao();
+            Tela.Show();
+        }
     }
 }
